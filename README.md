@@ -1,5 +1,7 @@
 # FACi · App del rendidor (prototipo Android)
 
+**Ver en línea:** https://raulberriosj-hash.github.io/faci-app/ — en escritorio se muestra dentro de un marco de teléfono; en el celular ocupa toda la pantalla. En Android, menú de Chrome → «Agregar a la pantalla principal» la instala como app.
+
 Prototipo navegable de la app móvil para rendidores. Es HTML/CSS/JS sin build,
 con el Design System de Inelcom (`css/tokens.css`) y patrones de Material 3.
 
