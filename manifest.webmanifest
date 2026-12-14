@@ -1,0 +1,17 @@
+{
+  "name": "FACi · Rendir gastos",
+  "short_name": "FACi",
+  "description": "Registra tus gastos en la rendición del mes desde el celular.",
+  "lang": "es-CL",
+  "start_url": "./#/inicio",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f7f9",
+  "theme_color": "#f1f7f9",
+  "icons": [
+    { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "iconos/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
